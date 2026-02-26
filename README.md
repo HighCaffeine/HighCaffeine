@@ -46,9 +46,9 @@
 4. [NetworkRPGServer](https://github.com/HighCaffeine/NetworkRPGServer) 청강대 2학년 프로젝트 RPG 서버
    
 
-5. [DreamCraft](https://github.com/HighCaffeine/DreamCraft) 청강대 학기작 프로젝트
+5. [DreamCraft](https://github.com/HighCaffeine/DreamCraft) 청강대 학기작 프로젝트 (드로잉 디펜스)
 
-6. [CKFinalProject](https://github.com/HighCaffeine/CKFinalProject) 청강대 졸업작품 프로젝트
+6. [Project Run](https://github.com/HighCaffeine/ProjectRun) 청강대 졸업작품 프로젝트 (3인 멀티 협동 탈출 액션)
    
 
 
