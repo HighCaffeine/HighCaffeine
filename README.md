@@ -20,7 +20,7 @@
 ![Redis](https://img.shields.io/badge/Redis-D82C20?style=flat&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
 
-### Libraries
+### Data Libraries
 ![RapidJSON](https://img.shields.io/badge/RapidJSON-00599C?style=flat&logo=c%2b%2b&logoColor=white)
 ![nlohmann/json](https://img.shields.io/badge/nlohmann%2Fjson-00599C?style=flat&logo=c%2b%2b&logoColor=white)
 ![Newtonsoft.Json](https://img.shields.io/badge/Newtonsoft.Json-512BD4?style=flat&logo=c-sharp&logoColor=white)
