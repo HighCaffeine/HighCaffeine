@@ -30,7 +30,10 @@
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-
+### Virtual
+![Xsens](https://img.shields.io/badge/Xsens-F37021?style=flat)
+![VSeeFace](https://img.shields.io/badge/VSeeFace-7B68EE?style=flat)
+![Warudo](https://img.shields.io/badge/Warudo-00C0FF?style=flat)
 
 ## Repositories
 
