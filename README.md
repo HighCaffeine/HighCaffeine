@@ -39,6 +39,7 @@
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white)
 ![FMOD](https://img.shields.io/badge/FMOD-000000?style=flat&logo=fmod&logoColor=white)
 ![Wwise](https://img.shields.io/badge/Wwise-1E1E1E?style=flat)
+![REAPER](https://img.shields.io/badge/REAPER-2E7D32?style=flat)
 ![Cakewalk](https://img.shields.io/badge/Cakewalk-FF6600?style=flat)
 
 ### Virtual & Motion Capture
