@@ -1,5 +1,5 @@
 **C++ Game Server Programmer**  
-C++ 비동기 게임 서버(IOCP), 실시간 동기화, 운영 자동화를 다룹니다.
+비동기 게임 서버(IOCP), 실시간 동기화, 운영 자동화를 다룹니다.
 
 [![Portfolio](https://img.shields.io/badge/Web_Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://highcaffeine.github.io/Portfolio/)
 [![Email](https://img.shields.io/badge/ghwns9099@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:ghwns9099@naver.com)
